@@ -14,7 +14,7 @@ public class CalculatorTest {
     @Test
     public void testSubtraction() {
         Calculator calculator = new Calculator();
-        int result = calculator.subtract(20, 10);
+        int result = calculator.subtract(-99, 12);
         assertEquals(10, result);
     }
 }
