@@ -15,6 +15,6 @@ public class CalculatorTest {
     public void testSubtraction() {
         Calculator calculator = new Calculator();
         int result = calculator.subtract(-99, 12);
-        assertEquals(10, result);
+        assertEquals(-111, result);
     }
 }
