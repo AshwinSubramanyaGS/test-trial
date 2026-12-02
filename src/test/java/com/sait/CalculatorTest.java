@@ -7,8 +7,8 @@ public class CalculatorTest {
     @Test
     public void testAddition() {
         Calculator calculator = new Calculator();
-        int result = calculator.add(10, 20);
-        assertEquals(30, result);
+        int result = calculator.add(40, 20);
+        assertEquals(60, result);
     }
 
     @Test
